@@ -1,5 +1,4 @@
 <script lang="ts">
-	import { page } from '$app/stores';
 	import { navigation, school } from '$lib/data/school';
 
 	let mobileOpen = $state(false);
