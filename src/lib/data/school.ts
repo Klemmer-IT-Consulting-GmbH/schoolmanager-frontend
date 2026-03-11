@@ -6,7 +6,7 @@ export const school = {
 	fax: '(0721) 78 51 18',
 	email: 'sekretariat@lindenschule.egg-leo.de',
 	rector: 'Peter Jock',
-	welcome: `Liebe Eltern und interessierte Gäste! Unsere Grundschule verstehen wir als ganzheitlichen lebendigen Lebensraum, in dem die Kinder sich wohl fühlen sollen! Wir verstehen uns als eine weltoffene Schule. Schwerpunkte unserer Arbeit liegen im musikalischen und künstlerischen Bereich sowie in Nachhaltigkeit und Naturschutz. Unsere Kinder sollen sicher auftreten und sich ausdrücken können, gesund und sportlich aufwachsen und unsere Einrichtung eines Tages selbstbewusst verlassen.`
+	welcome: `Liebe Eltern und interessierte Gäste! Unsere Grundschule verstehen wir als ganzheitlichen lebendigen Lebensraum, in dem die Kinder sich wohl fühlen sollen! Wir verstehen uns als eine weltoffene Schule. Schwerpunkte unserer Arbeit liegen im musikalischen und künstlerischen Bereich sowie in Nachhaltigkeit und Naturschutz. Unsere Kinder sollen sicher auftreten und sich ausdrücken können, gesund und sportlich aufwachsen und unsere Einrichtung eines Tages selbstbewusst verlassen. Die Zusammenarbeit mit mehreren Kooperationspartnern schätzen wir sehr. Kinder wachsen hier zu kleinen Persönlichkeiten heran und werden bestmöglich darin unterstützt, ihre sozialen, motorischen, musisch-ästhetischen und intellektuellen Fähigkeiten zu entwickeln.`
 };
 
 export const news = [
@@ -22,7 +22,7 @@ export const news = [
 		date: '10.02.2026',
 		title: 'Anmeldung neue Erstklässler',
 		content:
-			'Unsere diesjährige Anmeldung der neuen Erstklässler der Lindenschule findet am 10.02.2026 statt. Die Eltern der Kinder, die in unserem Schulbezirk wohnen, werden persönlich angeschrieben.'
+			'Unsere diesjährige Anmeldung der neuen Erstklässler der Lindenschule findet am 10.02.2026 statt. Die Eltern der Kinder, die in unserem Schulbezirk wohnen, werden persönlich angeschrieben. Im Brief finden Sie dann auch die entsprechenden Uhrzeiten.'
 	}
 ];
 
@@ -44,6 +44,7 @@ export const team = {
 			role: 'Leiterin Hort/Kernzeit',
 			name: 'S. Flaig',
 			hours: '',
+			phone: '0721 – 78 17 644',
 			email: 'kernzeit@lindenschule.egg-leo.de'
 		},
 		{
@@ -55,7 +56,7 @@ export const team = {
 		{ role: 'Hausmeister', name: 'Herr Breit', hours: '', email: '' }
 	],
 	teachers: [
-		{ name: 'I. Bernhardt', role: 'Lehrkraft, Klasse 1b', hours: 'nach Vereinbarung' },
+		{ name: 'I. Bernhardt', role: 'Lehrkraft, Klasse 1b, BiSS-Lehrkraft', hours: 'nach Vereinbarung' },
 		{ name: 'M. Birnbaum', role: 'Lehrkraft, Klasse 1b', hours: 'nach Vereinbarung' },
 		{ name: 'R. Engelhardt', role: 'Lehrkraft, Beratungslehrerin', hours: 'nach Vereinbarung' },
 		{ name: 'K. Koop', role: 'Lehrkraft, Klasse 2b', hours: 'nach Vereinbarung' },
@@ -85,6 +86,7 @@ export const schedule = {
 		{ period: '5. Stunde', time: '11:25 – 12:10 Uhr' },
 		{ period: '6. Stunde', time: '12:15 – 13:00 Uhr' }
 	],
+	note: 'Der 45-Minuten-Takt ist aufgehoben. Die Klassenleitung legt kleine Pausen individuell nach pädagogischem Bedarf ein. Die Schulglocke ertönt nur noch zu Beginn der ersten und zweiten Stunde sowie am Ende der Hofpause.',
 	holidays: [
 		{ name: 'Sommerferien 2024', dates: 'Do, 25.07.2024 – Sa, 07.09.2024' },
 		{ name: 'Herbstferien 2024', dates: 'Sa, 26.10.2024 – Sa, 02.11.2024' },
@@ -103,18 +105,36 @@ export const navigation = [
 		children: [
 			{ label: 'Unsere Schule', href: '/schule/unsere-schule' },
 			{ label: 'Schulteam', href: '/schule/schulteam' },
-			{ label: 'Leitbild', href: '/schule/leitbild' }
+			{ label: 'Beratung', href: '/schule/beratung' },
+			{ label: 'Leitbild', href: '/schule/leitbild' },
+			{ label: 'Schulprofil', href: '/schule/schulprofil' },
+			{ label: 'Grundschulförderklasse', href: '/schule/grundschulfoerderklasse' },
+			{ label: 'Inklusion', href: '/schule/inklusion' },
+			{ label: 'Lesekonzept – BiSS', href: '/schule/lesekonzept' }
 		]
 	},
 	{
 		label: 'Betreuung',
-		children: [{ label: 'Kernzeit', href: '/betreuung/kernzeit' }]
+		children: [
+			{ label: 'Kernzeit', href: '/betreuung/kernzeit' },
+			{ label: 'Hort', href: '/betreuung/hort' },
+			{ label: 'Ferienbetreuung', href: '/betreuung/ferienbetreuung' }
+		]
 	},
 	{
 		label: 'Eltern',
 		children: [
 			{ label: 'Elternbeirat', href: '/eltern/elternbeirat' },
-			{ label: 'Unterrichtszeiten & Ferien', href: '/eltern/unterrichtszeiten' }
+			{ label: 'Unterrichtszeiten & Ferien', href: '/eltern/unterrichtszeiten' },
+			{ label: 'Formulare', href: '/eltern/formulare' },
+			{ label: 'Schul-ABC (FAQ)', href: '/eltern/schul-abc' }
+		]
+	},
+	{
+		label: 'Unterstützung',
+		children: [
+			{ label: 'Kooperationen', href: '/unterstuetzung/kooperationen' },
+			{ label: 'Förderverein', href: '/unterstuetzung/foerderverein' }
 		]
 	}
 ];

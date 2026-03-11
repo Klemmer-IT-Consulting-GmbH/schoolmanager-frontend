@@ -1,5 +1,16 @@
 <script lang="ts">
 	import { school } from '$lib/data/school';
+
+	const tasks = [
+		'Die Anteilnahme der Eltern am Leben und an der Arbeit der Schule zu fördern',
+		'Wünsche und Anregungen aus Elternkreisen zu beraten und an die Schule weiterzuleiten',
+		'Das Verständnis der Erziehungsberechtigten für Fragen des Schullebens zu fördern',
+		'Für die Belange der Schule beim Schulträger und in der Öffentlichkeit einzutreten',
+		'An der Beseitigung von Störungen der Schularbeit durch Mängel der äußeren Schulverhältnisse mitzuwirken',
+		'Bei Maßnahmen des Jugendschutzes und der Freizeitgestaltung mitzuwirken',
+		'Maßnahmen zu beraten, die eine Erweiterung oder Einschränkung der Schule bewirken',
+		'Die Festlegung der schuleigenen Stundentafel und die Entwicklung schuleigener Curricula zu beraten'
+	];
 </script>
 
 <svelte:head><title>Elternbeirat – {school.name}</title></svelte:head>
@@ -10,39 +21,46 @@
 		<h1 class="text-3xl font-bold text-slate-800">Elternbeirat</h1>
 	</div>
 
-	<div class="bg-white rounded-xl border border-slate-200 p-6 mb-6">
-		<p class="text-slate-600 leading-relaxed">
-			Der Elternbeirat vertritt die Interessen der Eltern gegenüber der Schule und unterstützt das Schulleben durch aktive Mitarbeit bei Veranstaltungen, Projekten und der Kommunikation zwischen Elternhaus und Schule.
-		</p>
-	</div>
-
-	<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-		{#each [
-			{ role: 'Vorsitzender', name: 'N.N.', info: 'Wird jährlich neu gewählt' },
-			{ role: 'Stellv. Vorsitzende', name: 'N.N.', info: 'Wird jährlich neu gewählt' },
-			{ role: 'Schriftführerin', name: 'N.N.', info: 'Wird jährlich neu gewählt' },
-			{ role: 'Kassenwartin', name: 'N.N.', info: 'Wird jährlich neu gewählt' }
-		] as member}
-			<div class="bg-white rounded-xl border border-slate-200 p-4 flex items-start gap-3">
-				<div class="w-9 h-9 rounded-full bg-slate-100 flex items-center justify-center shrink-0 text-slate-400">
-					<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
-					</svg>
-				</div>
-				<div>
-					<p class="font-semibold text-slate-800 text-sm">{member.name}</p>
-					<p class="text-xs text-green-700 font-medium">{member.role}</p>
-					<p class="text-xs text-slate-400 mt-0.5">{member.info}</p>
-				</div>
+	<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+		<div class="bg-white rounded-xl border border-slate-200 p-5 flex items-start gap-4">
+			<div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+				<span class="text-green-700 font-bold">F</span>
 			</div>
-		{/each}
+			<div>
+				<p class="font-semibold text-slate-800">Franziska Rehme</p>
+				<p class="text-xs text-green-700 font-medium">1. Vorsitzende (SJ 23/24)</p>
+			</div>
+		</div>
+		<div class="bg-white rounded-xl border border-slate-200 p-5 flex items-start gap-4">
+			<div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+				<span class="text-green-700 font-bold">T</span>
+			</div>
+			<div>
+				<p class="font-semibold text-slate-800">Tamara Handy</p>
+				<p class="text-xs text-green-700 font-medium">2. Vorsitzende (SJ 23/24)</p>
+			</div>
+		</div>
 	</div>
 
-	<div class="mt-8 bg-green-50 border border-green-200 rounded-xl p-5">
-		<h3 class="font-semibold text-green-800 mb-2">Kontakt</h3>
-		<p class="text-sm text-green-700">
-			Für Anliegen an den Elternbeirat wenden Sie sich bitte über das Sekretariat an uns:
-			<a href="mailto:{school.email}" class="font-medium underline hover:text-green-900 transition-colors">{school.email}</a>
+	<div class="bg-white rounded-xl border border-slate-200 p-6 mb-6">
+		<p class="text-slate-600 leading-relaxed mb-4">
+			Der Elternbeirat ist die Vertretung der Eltern der Schüler einer Schule. Ihm obliegt es, das Interesse und die Verantwortung der Eltern für die Aufgaben der Erziehung zu wahren und zu pflegen, der Elternschaft Gelegenheit zur Information und Aussprache zu geben sowie Wünsche, Anregungen und Vorschläge der Eltern zu beraten und der Schule zu unterbreiten.
+		</p>
+
+		<h3 class="font-semibold text-slate-800 mb-3">Aufgaben des Elternbeirats</h3>
+		<ul class="space-y-2">
+			{#each tasks as task}
+				<li class="flex items-start gap-2 text-sm text-slate-600">
+					<span class="text-green-600 mt-0.5 shrink-0">•</span>
+					{task}
+				</li>
+			{/each}
+		</ul>
+	</div>
+
+	<div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+		<p class="text-xs text-slate-500">
+			Quelle: Schulgesetz für Baden-Württemberg (SchG) in der Fassung vom 1. August 1983, § 57 Elternbeirat
 		</p>
 	</div>
 </div>
